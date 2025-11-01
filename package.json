@@ -6,9 +6,9 @@
   "scripts": {
     "build": "strapi build",
     "deploy": "strapi deploy",
-    "develop": "strapi develop",
+    "develop": "strapi develop  -p 3001",
     "seed:example": "node ./scripts/seed.js",
-    "start": "strapi start",
+    "start": "strapi start  -p 3001",
     "strapi": "strapi"
   },
   "dependencies": {
